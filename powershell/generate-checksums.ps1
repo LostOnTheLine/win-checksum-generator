@@ -1,0 +1,2 @@
+# Placeholder for the PowerShell implementation. See batch script for logic; porting can be done as needed.
+Write-Host "PowerShell Win Checksum Generator. (Feature parity with batch version is planned.)"
